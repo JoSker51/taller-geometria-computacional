@@ -1,0 +1,13 @@
+# Ejecutables
+taller
+taller.exe
+taller_dbg
+taller_dbg.exe
+
+# Imagenes generadas durante pruebas
+*.ppm
+*.pgm
+
+# Archivos de compilacion
+*.o
+*.out
